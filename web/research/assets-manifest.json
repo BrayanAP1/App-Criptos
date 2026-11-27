@@ -1,0 +1,1057 @@
+[
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+    "file": "coins/1027.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/cloud/fonts/inter/Inter-Medium-new.woff2",
+    "file": "fonts/Inter-Medium.woff2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/cloud/fonts/inter/Inter-Bold-new.woff2",
+    "file": "fonts/Inter-Bold.woff2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
+    "file": "coins/1.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/cloud/fonts/inter/Inter-SemiBold-new.woff2",
+    "file": "fonts/Inter-SemiBold.woff2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/cloud/fonts/inter/Inter-Regular-new.woff2",
+    "file": "fonts/Inter-Regular.woff2",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1839.png",
+    "file": "coins/1839.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+    "file": "coins/825.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1839.svg",
+    "file": "sparklines/1839.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1.svg",
+    "file": "sparklines/1.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1027.svg",
+    "file": "sparklines/1027.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/825.svg",
+    "file": "sparklines/825.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/52.png",
+    "file": "coins/52.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png",
+    "file": "coins/5426.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+    "file": "coins/3408.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1958.png",
+    "file": "coins/1958.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1437.png",
+    "file": "coins/1437.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/32196.png",
+    "file": "coins/32196.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3408.svg",
+    "file": "sparklines/3408.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/52.svg",
+    "file": "sparklines/52.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1958.svg",
+    "file": "sparklines/1958.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5426.svg",
+    "file": "sparklines/5426.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/32196.svg",
+    "file": "sparklines/32196.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1437.svg",
+    "file": "sparklines/1437.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3957.png",
+    "file": "coins/3957.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/328.png",
+    "file": "coins/328.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1975.png",
+    "file": "coins/1975.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/74.png",
+    "file": "coins/74.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/29470.png",
+    "file": "coins/29470.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2010.png",
+    "file": "coins/2010.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1975.svg",
+    "file": "sparklines/1975.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3957.svg",
+    "file": "sparklines/3957.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/74.svg",
+    "file": "sparklines/74.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2010.svg",
+    "file": "sparklines/2010.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/328.svg",
+    "file": "sparklines/328.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/29470.svg",
+    "file": "sparklines/29470.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4943.png",
+    "file": "coins/4943.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/512.png",
+    "file": "coins/512.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/6535.png",
+    "file": "coins/6535.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1831.png",
+    "file": "coins/1831.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/7083.png",
+    "file": "coins/7083.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2.png",
+    "file": "coins/2.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4943.svg",
+    "file": "sparklines/4943.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2.svg",
+    "file": "sparklines/2.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/6535.svg",
+    "file": "sparklines/6535.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/512.svg",
+    "file": "sparklines/512.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1831.svg",
+    "file": "sparklines/1831.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/7083.svg",
+    "file": "sparklines/7083.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5805.png",
+    "file": "coins/5805.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/11419.png",
+    "file": "coins/11419.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/34387.png",
+    "file": "coins/34387.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/20947.png",
+    "file": "coins/20947.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/37263.png",
+    "file": "coins/37263.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/36148.png",
+    "file": "coins/36148.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/36148.svg",
+    "file": "sparklines/36148.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/37263.svg",
+    "file": "sparklines/37263.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/20947.svg",
+    "file": "sparklines/20947.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5805.svg",
+    "file": "sparklines/5805.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/34387.svg",
+    "file": "sparklines/34387.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/11419.svg",
+    "file": "sparklines/11419.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/33793.png",
+    "file": "coins/33793.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4642.png",
+    "file": "coins/4642.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/27772.png",
+    "file": "coins/27772.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5176.png",
+    "file": "coins/5176.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/22974.png",
+    "file": "coins/22974.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5994.png",
+    "file": "coins/5994.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5176.svg",
+    "file": "sparklines/5176.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/22974.svg",
+    "file": "sparklines/22974.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/27772.svg",
+    "file": "sparklines/27772.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4642.svg",
+    "file": "sparklines/4642.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/33793.svg",
+    "file": "sparklines/33793.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5994.svg",
+    "file": "sparklines/5994.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/35491.png",
+    "file": "coins/35491.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3155.png",
+    "file": "coins/3155.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3897.png",
+    "file": "coins/3897.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3635.png",
+    "file": "coins/3635.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4705.png",
+    "file": "coins/4705.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/39120.png",
+    "file": "coins/39120.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3635.svg",
+    "file": "sparklines/3635.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3897.svg",
+    "file": "sparklines/3897.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4705.svg",
+    "file": "sparklines/4705.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/39120.svg",
+    "file": "sparklines/39120.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/35491.svg",
+    "file": "sparklines/35491.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3155.svg",
+    "file": "sparklines/3155.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/7278.png",
+    "file": "coins/7278.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/30171.png",
+    "file": "coins/30171.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/19891.png",
+    "file": "coins/19891.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/36341.png",
+    "file": "coins/36341.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/21159.png",
+    "file": "coins/21159.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/24478.png",
+    "file": "coins/24478.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/24478.svg",
+    "file": "sparklines/24478.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/30171.svg",
+    "file": "sparklines/30171.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/7278.svg",
+    "file": "sparklines/7278.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/21159.svg",
+    "file": "sparklines/21159.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/19891.svg",
+    "file": "sparklines/19891.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/36341.svg",
+    "file": "sparklines/36341.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/33251.png",
+    "file": "coins/33251.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/35509.png",
+    "file": "coins/35509.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/27075.png",
+    "file": "coins/27075.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/6636.png",
+    "file": "coins/6636.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/36507.png",
+    "file": "coins/36507.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5488.png",
+    "file": "coins/5488.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/36507.svg",
+    "file": "sparklines/36507.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/35509.svg",
+    "file": "sparklines/35509.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/33251.svg",
+    "file": "sparklines/33251.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5488.svg",
+    "file": "sparklines/5488.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/6636.svg",
+    "file": "sparklines/6636.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/27075.svg",
+    "file": "sparklines/27075.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/8916.png",
+    "file": "coins/8916.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/11092.png",
+    "file": "coins/11092.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/13502.png",
+    "file": "coins/13502.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/33038.png",
+    "file": "coins/33038.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/34104.png",
+    "file": "coins/34104.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38849.png",
+    "file": "coins/38849.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/8916.svg",
+    "file": "sparklines/8916.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/11092.svg",
+    "file": "sparklines/11092.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/34104.svg",
+    "file": "sparklines/34104.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/13502.svg",
+    "file": "sparklines/13502.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/33038.svg",
+    "file": "sparklines/33038.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38849.svg",
+    "file": "sparklines/38849.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2087.png",
+    "file": "coins/2087.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/28321.png",
+    "file": "coins/28321.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/1321.png",
+    "file": "coins/1321.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/26997.png",
+    "file": "coins/26997.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/11841.png",
+    "file": "coins/11841.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/29210.png",
+    "file": "coins/29210.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/28321.svg",
+    "file": "sparklines/28321.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/1321.svg",
+    "file": "sparklines/1321.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/29210.svg",
+    "file": "sparklines/29210.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2087.svg",
+    "file": "sparklines/2087.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/26997.svg",
+    "file": "sparklines/26997.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/11841.svg",
+    "file": "sparklines/11841.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/5690.png",
+    "file": "coins/5690.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4030.png",
+    "file": "coins/4030.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/39064.png",
+    "file": "coins/39064.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/20396.png",
+    "file": "coins/20396.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4269.png",
+    "file": "coins/4269.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/39125.png",
+    "file": "coins/39125.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4030.svg",
+    "file": "sparklines/4030.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4269.svg",
+    "file": "sparklines/4269.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/5690.svg",
+    "file": "sparklines/5690.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/39064.svg",
+    "file": "sparklines/39064.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/39125.svg",
+    "file": "sparklines/39125.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/20396.svg",
+    "file": "sparklines/20396.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/7226.png",
+    "file": "coins/7226.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/4847.png",
+    "file": "coins/4847.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/7186.png",
+    "file": "coins/7186.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3794.png",
+    "file": "coins/3794.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/35697.png",
+    "file": "coins/35697.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/7186.svg",
+    "file": "sparklines/7186.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/7226.svg",
+    "file": "sparklines/7226.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3794.svg",
+    "file": "sparklines/3794.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2634.svg",
+    "file": "sparklines/2634.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/35697.svg",
+    "file": "sparklines/35697.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/4847.svg",
+    "file": "sparklines/4847.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2634.png",
+    "file": "coins/2634.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38892.png",
+    "file": "coins/38892.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2280.png",
+    "file": "coins/2280.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/131.png",
+    "file": "coins/131.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2563.png",
+    "file": "coins/2563.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/7950.png",
+    "file": "coins/7950.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38590.png",
+    "file": "coins/38590.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2280.svg",
+    "file": "sparklines/2280.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38590.svg",
+    "file": "sparklines/38590.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2563.svg",
+    "file": "sparklines/2563.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38892.svg",
+    "file": "sparklines/38892.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/131.svg",
+    "file": "sparklines/131.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/7950.svg",
+    "file": "sparklines/7950.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3077.png",
+    "file": "coins/3077.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/20641.png",
+    "file": "coins/20641.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/28177.png",
+    "file": "coins/28177.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/2694.png",
+    "file": "coins/2694.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38828.png",
+    "file": "coins/38828.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/29814.png",
+    "file": "coins/29814.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/2694.svg",
+    "file": "sparklines/2694.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/20641.svg",
+    "file": "sparklines/20641.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38828.svg",
+    "file": "sparklines/38828.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3077.svg",
+    "file": "sparklines/3077.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/28177.svg",
+    "file": "sparklines/28177.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/29814.svg",
+    "file": "sparklines/29814.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38482.png",
+    "file": "coins/38482.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/21794.png",
+    "file": "coins/21794.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/29270.png",
+    "file": "coins/29270.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/22861.png",
+    "file": "coins/22861.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3773.png",
+    "file": "coins/3773.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/8526.svg",
+    "file": "sparklines/8526.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/22861.svg",
+    "file": "sparklines/22861.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38482.svg",
+    "file": "sparklines/38482.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/29270.svg",
+    "file": "sparklines/29270.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/8526.png",
+    "file": "coins/8526.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3773.svg",
+    "file": "sparklines/3773.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/21794.svg",
+    "file": "sparklines/21794.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/3602.png",
+    "file": "coins/3602.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/34466.png",
+    "file": "coins/34466.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/23149.png",
+    "file": "coins/23149.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/6538.png",
+    "file": "coins/6538.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/16086.png",
+    "file": "coins/16086.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/10529.png",
+    "file": "coins/10529.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/34466.svg",
+    "file": "sparklines/34466.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/6538.svg",
+    "file": "sparklines/6538.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/3602.svg",
+    "file": "sparklines/3602.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/23149.svg",
+    "file": "sparklines/23149.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/10529.svg",
+    "file": "sparklines/10529.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/16086.svg",
+    "file": "sparklines/16086.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/36369.png",
+    "file": "coins/36369.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/29555.png",
+    "file": "coins/29555.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s2.coinmarketcap.com/static/img/coins/64x64/38127.png",
+    "file": "coins/38127.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://coinmarketcap.com/apple-touch-icon.png",
+    "file": "cmc-favicon.png",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/36369.svg",
+    "file": "sparklines/36369.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/29555.svg",
+    "file": "sparklines/29555.svg",
+    "status": "downloaded"
+  },
+  {
+    "url": "https://s3.coinmarketcap.com/generated/sparklines/web/7d/2781/38127.svg",
+    "file": "sparklines/38127.svg",
+    "status": "downloaded"
+  }
+]

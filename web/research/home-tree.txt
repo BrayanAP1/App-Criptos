@@ -1,0 +1,75 @@
+div.Box-sc-937528eb-0 jAaISZ 
+div.LayoutV2__StyledLayoutV2-sc-45760b36-1 qKqKV global-layout-v2 
+  div.main-content 
+    div.LayoutV2__Header-sc-45760b36-0 gKqhUv 
+      div.Box-sc-937528eb-0 cOpTAO 
+        div.Box-sc-937528eb-0 jAaISZ inner-banner 
+          div.Box-sc-937528eb-0 bEpgdt 
+      div.rLYzrW_global-header 
+        div.rLYzrW_main-header 
+          div.rLYzrW_main-header-left 
+          div.rLYzrW_main-header-right 
+    div.cmc-body-wrapper 
+      div.grid 
+        div.style__HomepageContainer-sc-402f0830-2 clprBh 
+          div.style__HomepageMainContent-sc-402f0830-3 dWQxbN 
+  section. 
+  div.Box-sc-937528eb-0 mqpbN 
+    section. 
+      div.Box-sc-937528eb-0 foPXlG block-newsletter 
+        div.CtxHRq_base-wrapper 
+          div.Box-sc-937528eb-0 ktpXdj 
+  section. 
+    footer.FooterV2__StyledFooter-sc-4b28ab6b-0 kQKfUr 
+      div.Box-sc-937528eb-0 eWuVnz 
+        div.FooterV2__FooterLeftSection-sc-4b28ab6b-3 fPHqgQ 
+          div.FooterV2__FooterLeftSectionMain-sc-4b28ab6b-4 ikXNtR 
+          div.FooterV2__CertificationBadges-sc-4b28ab6b-5 cqbysR 
+        div.twkpiG_footer-navigation 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+        div.footer-meta 
+          div.FooterV2__FooterMeta-sc-4b28ab6b-1 cvukjV © 2026 CoinMarketCap. All rights reserved
+          div.downloadBadge__FooterDownLoad-sc-df34e3e7-0 irDXaz 
+  div.BottomStatsBar__Wrapper-sc-694216dc-0 izzwVl 
+    div.styles__GlobalStatsWrapper-sc-abfbbcf6-0 drhypv global-stats 
+      div.Box-sc-937528eb-0 fGzQPr glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text Cryptos:
+        a.Box-sc-937528eb-0 jAaISZ cmc-link 67.02M
+      div.Box-sc-937528eb-0 fGzQPr glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text Exchanges:
+        a.Box-sc-937528eb-0 jAaISZ cmc-link 989
+      div.Box-sc-937528eb-0 fGzQPr glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text Market Cap:
+        div.GlobalStats__StyledGlobalStatValueItem-sc-1548122f-2 eqYmxb 
+          a.Box-sc-937528eb-0 jAaISZ cmc-link $2.1T
+          div.GlobalStats__StyledGlobalStatValueItem-sc-1548122f-2 eqYmxb 
+      div.Box-sc-937528eb-0 fGzQPr glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text 24h Vol:
+        div.GlobalStats__StyledGlobalStatValueItem-sc-1548122f-2 eqYmxb 
+          a.Box-sc-937528eb-0 jAaISZ cmc-link $55.14B
+          div.GlobalStats__StyledGlobalStatValueItem-sc-1548122f-2 eqYmxb 
+      div.Box-sc-937528eb-0 fGzQPr glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text Dominance:
+        a.Box-sc-937528eb-0 jAaISZ cmc-link 
+          span. 58.7%
+          span. 10.0%
+      div.Box-sc-937528eb-0 gwzOrA glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text 
+          em.Box-sc-937528eb-0 dGORIL icon-Gas-Filled 
+        div.b8b1-G_base popover-base 
+          div.Box-sc-937528eb-0 ixGTJP 
+      div.Box-sc-937528eb-0 gwzOrA glo-stat-item 
+        span.Box-sc-937528eb-0 fbOwBY base-text  Fear & Greed:
+        div.Box-sc-937528eb-0 ixGTJP 
+          a.Box-sc-937528eb-0 jAaISZ cmc-link 
+    section. 
+      div.Box-sc-937528eb-0 GetListed__Wrapper-sc-6d184f8f-0 jAaISZ eCoRTP 
+        div.b8b1-G_base popover-base 
+          button.Box-sc-937528eb-0 jRahNa PgCS3a_base bt-base PgCS3a_t-default PgCS3a_size-sm PgCS3a_v-primary PgCS3a_vd GetListed__StyledButton-sc-6d184f8f-1 gZyupy 
+        a.GetListed__StyledButton-sc-6d184f8f-1 GetListed__StyledLinkButton-sc-6d184f8f-2 gZyupy hPbgnA API
+  section. 
+  section. 

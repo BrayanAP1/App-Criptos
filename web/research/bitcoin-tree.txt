@@ -1,0 +1,45 @@
+div.Box-sc-937528eb-0 jAaISZ 
+div.LayoutV2__StyledLayoutV2-sc-45760b36-1 iqHzxz global-layout-v2 
+  div.main-content 
+    div.LayoutV2__Header-sc-45760b36-0 gKqhUv 
+      div.rLYzrW_global-header 
+        div.rLYzrW_main-header 
+          div.rLYzrW_main-header-left 
+          div.rLYzrW_main-header-right 
+    div.cmc-body-wrapper 
+      div.grid 
+        div.Box-sc-a5eb9d5b-0 styles__CurrenciesPageBaseWrapper-sc-7a9cac7b-0 styles__CurrenciesPageWrapper-sc-7a9cac7b-1 eeSFGc jxcnhW jAlbfe 
+          div.Box-sc-a5eb9d5b-0 styles__CoinStatsWrapper-sc-a5a944f4-0 eeSFGc gdAeKu coin-stats 
+          div.cdp-leaderboard-banner 
+          div.Box-sc-937528eb-0 styles__CoinTabsWrapper-sc-a2f47080-0 hghcDs kwEjWb coin-Tabs 
+          div.Box-sc-a5eb9d5b-0 styles__CoinChartWrapper-sc-7a9cac7b-3 eeSFGc eQjWJt coin-chart 
+          div.Box-sc-937528eb-0 jAaISZ 
+          div.Box-sc-a5eb9d5b-0 styles__CoinMarketsWrapper-sc-7a9cac7b-6 eeSFGc coin-Markets 
+          div.styles__AdWrapper-sc-7a9cac7b-14 jykcJW 
+          div.SectionCommonCard__RootCard-sc-7f4484ce-0 styles__CoinNewsWrapper-sc-f6095bc0-0 cuuDtq bXKgid coin-News 
+          div.SectionCommonCard__RootCard-sc-7f4484ce-0 styles__CoinCommunityWrapper-sc-3f562c5b-0 cuuDtq dmNWNZ coin-Community 
+          div.Box-sc-a5eb9d5b-0 styles__YieldsWrapper-sc-7a9cac7b-9 eeSFGc yields 
+          div.Box-sc-a5eb9d5b-0 styles__MarketCycleWrapper-sc-7a9cac7b-10 eeSFGc market-cycles 
+          div.Box-sc-a5eb9d5b-0 styles__CoinTreasuriesWrapper-sc-7a9cac7b-11 eeSFGc coin-treasuries 
+          div.Box-sc-a5eb9d5b-0 styles__CoinAboutWrapper-sc-f2926d84-0 eeSFGc gaaczJ coin-About 
+          div.Box-sc-a5eb9d5b-0 styles__SimilarCoinsWrapper-sc-7a9cac7b-8 eeSFGc similar-coins 
+          div.styles__ApiSectionWrapper-sc-4c57c9a4-0 kYYDnp coin-API 
+          div.Box-sc-a5eb9d5b-0 styles__CoinFooterWrapper-sc-7a9cac7b-4 eeSFGc hoyXLn coin-Footer 
+  section. 
+  section. 
+    footer.FooterV2__StyledFooter-sc-4b28ab6b-0 cmwkSp 
+      div.Box-sc-937528eb-0 eWuVnz 
+        div.FooterV2__FooterLeftSection-sc-4b28ab6b-3 fPHqgQ 
+          div.FooterV2__FooterLeftSectionMain-sc-4b28ab6b-4 ikXNtR 
+          div.FooterV2__CertificationBadges-sc-4b28ab6b-5 cqbysR 
+        div.twkpiG_footer-navigation 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+          div.FooterV2__FooterListWrapper-sc-4b28ab6b-2 beVwaN footer-list-wrapper 
+        div.footer-meta 
+          div.FooterV2__FooterMeta-sc-4b28ab6b-1 cvukjV © 2026 CoinMarketCap. All rights reserved
+          div.downloadBadge__FooterDownLoad-sc-df34e3e7-0 irDXaz 
+  section. 
+  section. 
